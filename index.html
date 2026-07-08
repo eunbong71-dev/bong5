@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>중학생 공부 MBTI & 철학 진단 테스트</title>
+    <meta name="description" content="나만의 공부 성향을 MBTI 형태로 재미있게 진단하고, 내가 공부를 하는 진짜 이유와 목적을 파악하여 멘토링 솔루션을 확인하세요!">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-decorations">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+    </div>
+
+    <div class="container">
+        <!-- 1. Intro Screen -->
+        <div id="intro-screen" class="glass-card screen active">
+            <div class="badge-wrapper">
+                <span class="badge">Study Style & Philosophy Diagnosis</span>
+            </div>
+            <h1>중학생 공부 MBTI<br>& 공부 철학 진단</h1>
+            <p class="subtitle">
+                공부할 때 나는 어떤 성향일까? 그리고 나는 왜 공부를 하고 있을까? 12가지 성향 질문과 5가지 가치관 성찰 질문을 통해 나만을 위한 진짜 공부 로드맵을 그려보세요!
+            </p>
+            <button id="start-btn" class="btn btn-primary">진단 시작하기 🚀</button>
+        </div>
+
+        <!-- 2. Quiz Screen -->
+        <div id="quiz-screen" class="glass-card screen">
+            <div class="progress-container">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+            <div class="badge-wrapper" style="margin-bottom: 10px;">
+                <span id="quiz-header-badge" class="badge">공부 MBTI 성향 진단</span>
+            </div>
+            <div id="question-counter" class="question-counter" style="text-align: center;">성향 질문 1 / 12</div>
+            <div id="question-text" class="question-text" style="text-align: center; margin-top: 15px;">질문 내용이 여기에 들어갑니다.</div>
+            <div id="options-list" class="options-list">
+                <!-- Options will be dynamically rendered here -->
+            </div>
+        </div>
+
+        <!-- 3. Loading Screen -->
+        <div id="loading-screen" class="glass-card screen">
+            <div class="loader-wrapper">
+                <div class="loader"></div>
+                <div id="loading-text" class="loading-text">답변을 정밀 분석하고 있어요...</div>
+            </div>
+        </div>
+
+        <!-- 4. Result Screen -->
+        <div id="result-screen" class="glass-card screen">
+            <div class="result-header">
+                <div class="badge-wrapper">
+                    <span class="badge">나의 종합 진단 보고서</span>
+                </div>
+                <div id="mbti-tag" class="mbti-tag">ISTJ</div>
+                <div id="mbti-title" class="mbti-title">로딩 중...</div>
+                <div id="mbti-summary" class="mbti-summary">요약 설명이 표시됩니다.</div>
+            </div>
+
+            <!-- Philosophy Section -->
+            <div class="result-section" style="border: 1px solid rgba(6, 182, 212, 0.3); background: rgba(6, 182, 212, 0.03);">
+                <div class="section-title" style="color: var(--secondary);">
+                    <span>🌱</span> 나의 공부 철학 유형: <span id="philosophy-tag" style="color: #fff; margin-left: 5px; font-weight: 800;">성장하는 탐구자</span>
+                </div>
+                <div id="philosophy-comment" class="section-content">
+                    공부 철학에 관한 피드백 문구가 여기에 출력됩니다.
+                </div>
+            </div>
+
+            <!-- Characteristics Section -->
+            <div class="result-section">
+                <div class="section-title">
+                    <span>🔍</span> 나의 공부 성향 & 특징
+                </div>
+                <div id="mbti-characteristics" class="section-content">
+                    성격의 세부적인 특징이 들어갑니다.
+                </div>
+            </div>
+
+            <!-- Custom Tips Section -->
+            <div class="result-section">
+                <div class="section-title">
+                    <span>💡</span> 나만을 위한 3가지 공부 솔루션
+                </div>
+                <ul id="mbti-tips" class="tips-list">
+                    <li>솔루션 1</li>
+                    <li>솔루션 2</li>
+                    <li>솔루션 3</li>
+                </ul>
+            </div>
+
+            <!-- Actions -->
+            <div class="result-actions">
+                <button id="restart-btn" class="btn btn-primary">테스트 다시 하기 🔄</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
